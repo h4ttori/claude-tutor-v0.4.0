@@ -1,0 +1,49 @@
+# ============================================================
+# claude-tutor — .gitignore
+# ============================================================
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.idea/
+.vscode/
+
+# --- Python (server side) ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+*.egg
+build/
+dist-python/
+
+# --- Backups del instalador ---
+*.bak
+
+# --- Cowork / runtime cache (no debe subirse) ---
+.mcpb-cache/
+
+# --- Datos de aprendices (privados, viven en el workspace del usuario, NO en el repo) ---
+tutor-learners.json
+tutor-sessions-index.json
+tutor-sessions/
+
+# --- Claude Desktop config local (cada usuario tiene la suya) ---
+claude_desktop_config.json
+
+# --- Build output del paquete distribuible ---
+*.zip
+release/
+build/
+
+# --- Archivos de credenciales (nunca commitear) ---
+.env
+*.pem
+*.key
+storage_state.json

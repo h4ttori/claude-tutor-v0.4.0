@@ -1,0 +1,9 @@
+{
+  "name": "claude-tutor",
+  "version": "0.4.0",
+  "description": "Claude como tutor gamificado: sesiones de aprendizaje prácticas basadas en tu material de NotebookLM, con rutas personalizadas, quizzes, XP, badges y soporte multi-aprendiz.",
+  "author": {
+    "name": "Luis"
+  },
+  "keywords": ["education", "tutor", "gamification", "learning", "notebooklm", "quiz", "multi-learner"]
+}
